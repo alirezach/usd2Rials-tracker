@@ -54244,5 +54244,11 @@
     "date_gr": "2026/12/1",
     "source": "tgju",
     "price_avg": 2969000
+  },
+  {
+    "date_pr": "1405/09/12",
+    "date_gr": "2026/12/2",
+    "source": "tgju",
+    "price_avg": 2940250
   }
 ]
